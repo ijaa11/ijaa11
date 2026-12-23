@@ -1,4 +1,4 @@
-# Hi, I'm Izza 🪰
+# Hi, I'm Izza Afzal Murtaza 🪰
 Survivor of a vocational high school, majoring in Software Engineering. Officially "software engineering", practically **software suffering**.
 
 ## 🧟 About Me
